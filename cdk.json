@@ -1,0 +1,8 @@
+{
+  "app": "npx ts-node --prefer-ts-exts deploy.ts",
+  "watch": {
+    "include": [
+      "src/"
+    ]
+  }
+}

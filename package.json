@@ -1,0 +1,22 @@
+{
+  "name": "agentcore-starter",
+  "version": "0.0.1",
+  "description": "AgentCore Starter",
+  "main": "deploy.ts",
+  "scripts": {
+    "build": "tsc",
+    "deploy": "cdk deploy",
+    "destroy": "cdk destroy",
+    "synth": "cdk synth",
+    "diff": "cdk diff",
+    "watch": "cdk watch"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.210.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.2.1",
+    "typescript": "5.9.2",
+    "aws-cdk": "2.1024.0"
+  }
+}

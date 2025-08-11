@@ -1,0 +1,6 @@
+/.idea/
+/cdk.out/
+/node_modules/
+/cdk.context.json
+/deploy.js
+/deploy.d.ts
